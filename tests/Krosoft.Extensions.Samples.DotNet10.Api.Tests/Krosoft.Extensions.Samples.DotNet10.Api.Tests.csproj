@@ -11,7 +11,7 @@
 		<PackageReference Include="Krosoft.Extensions.Testing.Cqrs" Version="2026.12.9.14838" />
 		<PackageReference Include="Krosoft.Extensions.Testing" Version="2026.12.9.14838" />
 		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.9.14810" />
-		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire.Storage.InMemory" Version="2026.12.9.14832" />
+		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire.Storage.InMemory" Version="2026.12.10.14878" />
 		
 		<!--  CVE-2026-33116 / CVE-2026-26171 : System.Security.Cryptography.Xml DoS vulnerabilities -->
 		<PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.16" />
