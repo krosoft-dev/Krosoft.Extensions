@@ -8,14 +8,14 @@
 		<DockerComposeProjectPath>..\docker-compose.dcproj</DockerComposeProjectPath>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="Krosoft.Extensions.Blocking.Memory" Version="2026.12.11.15028" />
-		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors" Version="2026.12.17.15177" />
-		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors.Identity" Version="2026.12.17.15177" />
-		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors.Validations" Version="2026.12.17.15177" />
-		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework" Version="2026.12.9.14810" />
-		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.9.14810" />
-		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire" Version="2026.12.10.14878" />
-		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire.Storage.InMemory" Version="2026.12.10.14878" />
+		<PackageReference Include="Krosoft.Extensions.Blocking.Memory" Version="2026.12.18.15255" />
+		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors" Version="2026.12.17.15219" />
+		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors.Identity" Version="2026.12.17.15219" />
+		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors.Validations" Version="2026.12.17.15219" />
+		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework" Version="2026.12.17.15220" />
+		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.17.15220" />
+		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire" Version="2026.12.18.15248" />
+		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire.Storage.InMemory" Version="2026.12.18.15248" />
 		<PackageReference Include="Krosoft.Extensions.Options" Version="2026.11.17.13919" />
 		<PackageReference Include="Krosoft.Extensions.Pdf" Version="2026.12.17.15192" />
 		<PackageReference Include="Krosoft.Extensions.Reporting.Csv" Version="2026.12.17.15200" />
