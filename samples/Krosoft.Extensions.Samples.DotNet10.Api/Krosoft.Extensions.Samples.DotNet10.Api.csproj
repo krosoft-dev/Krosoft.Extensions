@@ -12,8 +12,8 @@
 		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors" Version="2026.12.28.15449" />
 		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors.Identity" Version="2026.12.28.15449" />
 		<PackageReference Include="Krosoft.Extensions.Cqrs.Behaviors.Validations" Version="2026.12.28.15449" />
-		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework" Version="2026.12.27.15411" />
-		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.27.15411" />
+		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework" Version="2026.12.29.15565" />
+		<PackageReference Include="Krosoft.Extensions.Data.EntityFramework.InMemory" Version="2026.12.29.15565" />
 		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire" Version="2026.12.18.15248" />
 		<PackageReference Include="Krosoft.Extensions.Jobs.Hangfire.Storage.InMemory" Version="2026.12.18.15248" />
 		<PackageReference Include="Krosoft.Extensions.Options" Version="2026.12.27.15422" />
